@@ -1,0 +1,38 @@
+Write a function to find whether the given number is a prime or not. If the given number is prime, then the function will return as '1', other wise it returns as '0'.
+
+Input Format:
+Input consists of single integer input represents the given num value
+Output Format:
+Prints 'Prime' or 'Not prime'
+Constraints:
+NA
+Example:
+Sample Input:
+5
+Sample Output:
+Prime
+Explanation:
+NA
+
+
+#include<iostream>
+using namespace std;
+int main(){
+  int num;
+  cin>>num;
+  bool isPrime=true;
+  if(num<=1){
+    isPrime=false;
+  }else{
+    for(int i=2;i*i<=num;i++){
+      if(num%i==0){
+        isPrime=false;
+        break;
+      }
+    }
+  }if(isPrime){
+    cout<<"Prime"<<endl;
+  }else{
+    cout<<"Not prime"<<endl;
+  }
+}

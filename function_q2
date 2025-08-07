@@ -1,0 +1,22 @@
+Write a  function to find the factorial of a given number. 
+INPUT & OUTPUT FORMAT:
+Input consists of 1 integer.
+The output consists of 1 integer.
+Constraints:
+NA
+Example:
+SAMPLE INPUT:
+5
+SAMPLE OUTPUT:
+120
+
+#include<iostream>
+using namespace std;
+int main(){
+  int num;
+  cin>>num;
+  int result=1;
+  for(int i=2;i<=num;i++){
+    result*=i;
+  }cout<<result<<endl;
+}
